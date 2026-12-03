@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Application Security Center Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.3" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowLeft)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowRight)" />
+
+  <!-- Animated Background Elements (Behind Foreground Text) -->
+  <g opacity="0.55">
+    <!-- Pulsing Security Radar Rings on Right -->
+    <circle cx="1010" cy="160" r="55" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 1010 160" to="360 1010 160" dur="24s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1010" cy="160" r="85" fill="none" stroke="#8b5cf6" stroke-width="1.2" stroke-dasharray="14 8">
+      <animateTransform attributeName="transform" type="rotate" from="360 1010 160" to="0 1010 160" dur="32s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1010" cy="160" r="115" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.5">
+      <animate attributeName="r" values="105;120;105" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Shield Icon inside Radar -->
+    <path d="M1010 124 L1038 136 V162 C1038 180 1026 194 1010 200 C994 194 982 180 982 162 V136 Z"
+          fill="#0f172a" stroke="#22d3ee" stroke-width="2" />
+    <path d="M998 162 L1006 170 L1024 152" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Subtle Scanning Line -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accentLine)" opacity="0.5">
+      <animate attributeName="y" values="20;300;20" dur="8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Foreground Text & Badges (Guaranteed Always Visible on Top) -->
+  <g transform="translate(72, 95)">
+    <rect x="0" y="-34" width="210" height="26" rx="13" fill="#0ea5e9" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="14" y="-16" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      DEVSECOPS &amp; CNAPP
+    </text>
+
+    <text x="0" y="30" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Application
+    </text>
+    <text x="0" y="78" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="42" font-weight="800" fill="#38bdf8" letter-spacing="-0.5">
+      Security Center
+    </text>
+
+    <text x="0" y="122" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Open-Source SAST, DAST, SCA, eBPF Runtime, CSPM &amp; SaaS Platforms
+    </text>
+  </g>
+</svg>
