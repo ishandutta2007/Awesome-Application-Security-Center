@@ -142,7 +142,9 @@ A curated list of the best open-source application security center & CNAPP softw
 
 ---
 
+## Sector Overview & Market Dynamics
 
+The global Application Security (AppSec) and Cloud-Native Application Protection Platform (CNAPP) market is estimated at roughly $10–15 billion annually and is growing rapidly as organizations shift security left into CI/CD pipelines and cloud-native environments. The sector is moderately fragmented, featuring a mix of consolidated enterprise platforms (such as Wiz, Prisma Cloud, and Snyk) alongside specialized point solutions and widely adopted open-source tools across SAST, DAST, SCA, and runtime security.
 
 ## SaaS / Hosted Platforms
 
