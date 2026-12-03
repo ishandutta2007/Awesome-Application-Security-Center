@@ -107,6 +107,18 @@ The global Application Security (AppSec) and Cloud-Native Application Protection
 
 Contributions are welcome! Please feel free to submit a Pull Request to add new open-source AppSec tools, update star counts, or refine SaaS pricing details.
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Application-Security-Center&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Application-Security-Center&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting **Awesome Application Security Center**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your team and community
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
 ## 📄 License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
